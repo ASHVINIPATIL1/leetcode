@@ -11,6 +11,14 @@ class Solution:
 
         result = x[::-1]
 
-        return sign * int(result) if (-2**31) <= int(result) <= (2**31) - 1 else 0 
+        limit = str(2**31) if sign == -1 else str(2**31 - 1)
+
+        if len(result) > len(limit):
+            return 0
+
+        if len(result) == len(limit) and result > limit:
+            return 0
+
+        return sign * int(result)
 
         
