@@ -38,3 +38,30 @@ class Solution:
             result[-1].append(val)
 
         return result
+
+    # def topView(slef, root):
+    #     ans = []
+
+    #     if root is None:
+    #         return ans
+
+    #     mpp = {}
+
+    #     q = deque([(root, 0)])
+
+    #     while q:
+    #         node, line = q.popleft()
+
+    #         if line not in mpp:
+    #             mpp[line] = node.val
+
+    #         if node.left:
+    #             q.append((node.left, line - 1))
+
+    #         if node.right:
+    #             q.append((node.right, line + 1))
+
+    #     for i in sorted(mpp):
+    #         ans.append(mpp[i])
+
+    #     return ans 
