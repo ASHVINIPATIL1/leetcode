@@ -30,13 +30,19 @@ class Solution:
 
                 if i == 0:
                     first = cur_id
+
                 if i == size - 1:
                     last = cur_id
+
                 if node.left:
                     q.append((node.left, cur_id*2+1))
+
                 if node.right:
                     q.append((node.right, cur_id*2+2))
 
             ans = max(ans, last - first + 1)
 
         return ans
+
+# Time complexity - O(N)
+# Space complexity - O(N)
