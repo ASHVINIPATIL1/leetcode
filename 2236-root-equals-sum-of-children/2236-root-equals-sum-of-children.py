@@ -8,7 +8,4 @@ class Solution:
     def checkTree(self, root: TreeNode | None) -> bool:
         sum = root.left.val + root.right.val
         
-        if sum == root.val:
-            return True
-        else:
-            return False
+        return sum == root.val
